@@ -1,0 +1,6 @@
+@DocChat.API_HostAddress = http://localhost:5110
+
+GET {{DocChat.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
